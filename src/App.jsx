@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import React from 'react';
 import { AuroraBackground } from './components/ui/aurora-background';
-import Footer from './components/Footer';
 import Navbar from './components/Navbar';
 
 const App = () => {
@@ -61,8 +60,6 @@ const App = () => {
           </motion.div>
         </div>
       </AuroraBackground>
-      {/* Footer */}
-      <Footer />
     </>
   );
 };
